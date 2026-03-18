@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { ref, computed, onMounted, onUnmounted } from 'vue';
-import { SnakeGameLogic, DEFAULT_CONFIG } from './logic/snakeGame';
-import type { Direction, GameStatus, GameState, SnakeNode, Position } from './types/snake';
+import { SnakeGameLogic, DEFAULT_CONFIG } from '../logic/snakeGame';
+import type { Direction, GameState } from '../types/snake';
 
 // 实例化游戏逻辑
 const gameLogic = new SnakeGameLogic(DEFAULT_CONFIG);
